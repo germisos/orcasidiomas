@@ -1,106 +1,229 @@
-{[Orcas Idiomas]}  {Início} {Professores} {Aulas} {Aviação} {Clientes} {Traduções} {Curso} {Contato} 
-Professor de espanhol em Cotia
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orcas Idiomas – Professor de Espanhol em Cotia</title>
+<meta name="description" content="Aulas de espanhol em Cotia, Granja Viana e Vargem Grande Paulista: particulares, in company, online e espanhol para aviação. Aula experimental grátis.">
+<meta property="og:title" content="Orcas Idiomas – Professor de Espanhol em Cotia">
+<meta property="og:description" content="Aulas de espanhol sob medida, na sua casa, na sua empresa ou online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10222d;--sea:#0d3b4f;--teal:#1b7f8f;--sun:#f0b429;--foam:#f4f8f9;--line:#d8e3e7;--white:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.65 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--foam)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--sea)}
+h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:.6em}h3{font-size:1.25rem;margin:1.4em 0 .4em}
+a{color:var(--teal)}
+img{max-width:100%;display:block;border-radius:6px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header{background:var(--sea);position:sticky;top:0;z-index:5}
+.bar{max-width:1100px;margin:auto;padding:.6rem 1.2rem;display:flex;align-items:center;gap:1.2rem}
+.bar img{height:44px;width:auto;border-radius:4px}
+nav{display:flex;gap:.2rem;overflow-x:auto;scrollbar-width:none;flex:1}
+nav::-webkit-scrollbar{display:none}
+[role=tab]{color:#cfe3e8;text-decoration:none;padding:.5rem .9rem;border-radius:999px;white-space:nowrap;font-weight:500;font-size:.95rem}
+[role=tab]:hover{color:#fff}
+[role=tab][aria-selected=true]{background:var(--sun);color:var(--ink)}
+main{max-width:1100px;margin:auto;padding:2.5rem 1.2rem 4rem}
+[role=tabpanel]{animation:in .25s ease}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){[role=tabpanel]{animation:none}html{scroll-behavior:auto}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero p.lead{font-size:1.2rem;margin:1rem 0 1.6rem;max-width:34em}
+.hero img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:18px 18px 18px 90px}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border-radius:10px;margin:0 .6rem .6rem 0}
+.btn:hover{background:#ffc94d}
+.btn.alt{background:transparent;border:2px solid var(--sea);color:var(--sea)}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3.5rem;border-top:2px solid var(--line);padding-top:2rem}
+.points h3{margin-top:0}
+.split{display:grid;grid-template-columns:260px 1fr;gap:2rem;align-items:start;margin:1.5rem 0;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+.split img{width:100%;aspect-ratio:1;object-fit:cover}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin:1.5rem 0}
+.prose{max-width:42rem}
+.prose p,.prose ul{margin-bottom:1em}
+ul.check{list-style:none;padding:0}
+ul.check li{padding-left:1.6rem;position:relative;margin-bottom:.4rem}
+ul.check li::before{content:"";position:absolute;left:0;top:.6em;width:.7rem;height:.7rem;border-radius:50%;background:var(--teal)}
+.big{background:var(--sea);color:#fff;border-radius:16px;padding:2rem;margin:1.5rem 0}
+.big strong{font:700 clamp(2.6rem,7vw,4.4rem)/1 Fraunces,serif;color:var(--sun);display:block}
+.levels{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.levels span{border:2px solid var(--teal);border-radius:8px;padding:.4rem .9rem;font-weight:600}
+.levels span small{display:block;font-weight:400;font-size:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.chips span{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-weight:600}
+.contact a.row{display:flex;gap:.8rem;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
+.contact a.row b{min-width:6.5rem;color:var(--teal)}
+.wa{position:fixed;right:1rem;bottom:1rem;z-index:6;display:flex;align-items:center;gap:.5rem;background:#25d366;color:#08331a;font-weight:600;text-decoration:none;padding:.75rem 1.1rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.wa svg{width:22px;height:22px;fill:currentColor}
+@media(max-width:520px){.wa span{display:none}.wa{padding:.8rem}}
+footer{background:var(--sea);color:#a9c5cd;text-align:center;padding:1.8rem 1rem;font-size:.9rem}
+footer a{color:#fff}
+@media(max-width:760px){.hero,.two,.split,.points{grid-template-columns:1fr}.bar img{height:36px}.split img{max-width:200px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="#inicio" data-t="inicio"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwL2yXjrvxqtjr7wyf8KfMmgYlzPsLWZDqDSnSZ6zdxsNtJwNOwBrFh1I_jRwZ7I5KqZ7WpWbufkJ5zkyP_nC_iLdcVvzctJ-0brb8UsA4J3cjbg_QaqzE6fpm78Lyq36Cu5s6Y5fk2GI/s1600/Logo+5+-+1080.jpg" alt="Orcas Idiomas"></a>
+<nav role="tablist" aria-label="Seções do site">
+<a role="tab" href="#inicio" data-t="inicio">Início</a>
+<a role="tab" href="#professores" data-t="professores">Professores</a>
+<a role="tab" href="#aulas" data-t="aulas">Aulas</a>
+<a role="tab" href="#aviacao" data-t="aviacao">Aviação</a>
+<a role="tab" href="#clientes" data-t="clientes">Clientes</a>
+<a role="tab" href="#traducoes" data-t="traducoes">Traduções</a>
+<a role="tab" href="#curso" data-t="curso">Curso</a>
+<a role="tab" href="#contato" data-t="contato">Contato</a>
+</nav></div></header>
 
-Somos professores de idiomas e acreditamos que o espanhol, depois do inglês, é a língua mais importante hoje. Por isso, nosso foco é o espanhol.
-{Agendar aula experimental grátis} {Ver as aulas} 
-[Equipe em aula de espanhol] 
-O professor se adapta a você
+<main>
+<section id="inicio" role="tabpanel">
+<div class="hero">
+<div>
+<h1>Professor de espanhol em Cotia</h1>
+<p class="lead">Somos professores de idiomas e acreditamos que o espanhol, depois do inglês, é a língua mais importante hoje. Por isso, nosso foco é o <strong>espanhol</strong>.</p>
+<a class="btn" href="https://wa.me/5511969400675?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20de%20espanhol." target="_blank" rel="noopener">Agendar aula experimental grátis</a>
+<a class="btn alt" href="#aulas">Ver as aulas</a>
+</div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKA_BiyTwYo4DWL97_lmN4pWMy2HyqJ30CzC7zvTAbjhKQ97L8N8nIwfAYEfG2HV6QH0RkQ1nCjp7_k4EJRGSMVOxT3iEIIJH4VyiZs0ttX6kYvgh6s394XXqb8JftOggMKLu7cd4wTx4/s1600/empleados2.jpg" alt="Equipe em aula de espanhol">
+</div>
+<div class="points">
+<div><h3>O professor se adapta a você</h3><p>Sem "tempo-aula" imposto e sem livros de franquia. Cada aluno tem necessidades e objetivos próprios, e os resultados que buscamos são os que você quer atingir.</p></div>
+<div><h3>Na sua casa ou na sua empresa</h3><p>Aprenda com horários flexíveis, onde for melhor para você.</p></div>
+<div><h3>Experiência de sobra</h3><p>Professores universitários, com vivência no exterior, nativos e brasileiros.</p></div>
+</div>
+</section>
 
-Sem "tempo-aula" imposto e sem livros de franquia. Cada aluno tem necessidades e objetivos próprios, e os resultados que buscamos são os que você quer atingir.
-Na sua casa ou na sua empresa
+<section id="professores" role="tabpanel" hidden>
+<h2>Professores de espanhol</h2>
+<p class="prose">Somos um grupo de professores que, com a experiência adquirida no ensino de idiomas, decidiu criar uma escola de idiomas com foco no espanhol.</p>
+<div class="split">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiQVkQXkwwiThOqXdy8YcQ7h0HHIzXFGLZpas67cY7PwjIjf99KTB9XqQAlhDWcdRAniS3kIFVgGVqmOtuXRwkiheKHh9fx8gRdraL2hoXha0d1Fg3SDIq1jbe-wiskeUuvxaAShwZWfQ/s1600/traje.jpg" alt="Germán G. Sosa">
+<div class="prose"><h3 style="margin-top:0">Germán G. Sosa</h3>
+<p>Professor de espanhol e poeta, apaixonado pelas duas línguas. Licenciado em Administração Naviera e Perito em Administração Naviera pela Universidad de la Marina Mercante (Argentina), com pós-graduação em Formação de Professores para o Ensino Superior pela Universidade Paulista – UNIP (Brasil).</p>
+<p>Depois de trabalhar em vários empregos na Argentina, mudou-se para o Brasil, onde encontrou sua paixão pelo ensino e pela tradução. Escreve poemas em espanhol e português e reuniu-os no livro <em>Poemas da Alma</em>, em edição bilíngue.</p>
+<a class="btn" href="https://pay.hotmart.com/N83321525J?checkoutMode=2" target="_blank" rel="noopener">Comprar o livro de poemas</a></div>
+</div>
+<div class="split">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh45BADpGLq8Zl8hUKhG4JGgEHxth0s3OpvbUHpHLuDQRhXREF-a29x0QPKMX_1SGLtaryGhrk6U0XhoXYUbzUUyV1FcmgTYVPn2ActtS8cl7wgCWUWH3F9HDAm2UnQb_mliTDcfSpAM04/s1600/PC020292.JPG" alt="Elaine Guerim">
+<div class="prose"><h3 style="margin-top:0">Elaine Guerim</h3>
+<ul class="check"><li>Licenciatura em Português e Espanhol</li>
+<li>Certificado de proficiência internacional em espanhol: <strong>C2, nível superior (D.E.L.E.)</strong></li>
+<li>CELU – Certificado de Español Lengua y Uso, nível avançado</li>
+<li>Examinadora dos exames internacionais D.E.L.E.</li></ul>
+<p>Os Diplomas de Espanhol como Língua Estrangeira (DELE) são títulos oficiais do grau de domínio do idioma, outorgados pelo Instituto Cervantes em nome do Ministério de Educação da Espanha.</p></div>
+</div>
+<p class="prose">Nosso quadro conta com professores de espanhol <strong>nativos e brasileiros</strong>. Consulte também por outros idiomas: inglês, italiano e francês.</p>
+</section>
 
-Aprenda com horários flexíveis, onde for melhor para você.
-Experiência de sobra
+<section id="aulas" role="tabpanel" hidden>
+<h2>Aulas particulares de espanhol</h2>
+<div class="two">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAB6IbQsC63l0wOoRJOh-AIe7prUA6NVA0PUjT6Tf1Cyic9KNU3tywFCdh5y807BDCjsrmb6sxMtwCxMA8N-rPOlDZb6woUXkavOigjDbj7izAIsGNywji6JfnIfsabsHlL_3ISQnadLs/s1600/mesa+reunion.jpg" alt="Reunião de trabalho">
+<div><p style="margin-bottom:.6em">Em grupo ou individuais, na sua casa ou na sua empresa.</p>
+<ul class="check"><li>Aulas individuais e coletivas</li><li>In company</li><li>Na residência do aluno</li><li>Material importado e material desenvolvido pelos próprios professores</li><li>Áudios, textos, músicas e filmes</li></ul></div>
+</div>
+<div class="two">
+<div class="prose"><h3 style="margin-top:0">Para a sua empresa</h3>
+<p>Promovemos capacitações em espanhol para funcionários e diretores. Criamos programas personalizados para aulas individuais ou grupos reduzidos, adaptados às necessidades de cada setor e aos interesses dos alunos.</p>
+<p>Os cursos são coordenados e supervisionados por especialistas e seguem rigorosos padrões internacionais de ensino.</p></div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNd8OB0LlaGp8CM84nBZi5pv8cxJpuY6XeCkK2QFwIL0pasStl-Mh6DNCRMgm4z3sEu5LajYutfOVV988ve7dx3NV2B4LEVL08Zh7ndtrPaYSm-acWKncwF2PIeM5aGxxjN4bfwGVlXNw/s1600/Ejecutivo+Exitoso.jpg" alt="Executivo bem-sucedido">
+</div>
+<h3>Níveis do Quadro Europeu Comum de Referência</h3>
+<div class="levels"><span>A1<small>Básico</small></span><span>A2<small>Básico</small></span><span>B1<small>Independente</small></span><span>B2<small>Independente</small></span><span>C1<small>Competente</small></span><span>C2<small>Competente</small></span></div>
+</section>
 
-Professores universitários, com vivência no exterior, nativos e brasileiros.
+<section id="aviacao" role="tabpanel" hidden>
+<h2>Espanhol para aviação</h2>
+<div class="two">
+<div class="big"><strong>65%</strong>dos voos internacionais que saem do Brasil vão para países de língua espanhola.</div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6U4zgJDYPeMRGkSKMXTX-2npQEZckptGfhN-qVXsWgzEpIz2JPhUorgJDSKPZmiq64vsGqRs1-vGP-FnGWicThQCwycRiZZqhVDjm2HNZJHWZXQYqZG3GgtzsuTCmTbYw7ep8zulgZPg/s1600/decolagem-aviao.jpg" alt="Avião decolando">
+</div>
+<div class="prose">
+<p>Empresas como GOL e Avianca permitem que o candidato faça prova de espanhol nos processos seletivos.</p>
+<h3>O curso</h3>
+<p>Pela nossa experiência, o nível exigido pelas empresas de aviação vai até o <strong>B1</strong>. Por isso ensinamos até esse nível, o mínimo exigido, com ênfase na fala, sem descuidar de leitura, escrita e interpretação de textos.</p>
+<ul class="check"><li>A1 e A2: 6 meses</li><li>B1: 4 meses</li></ul>
+<p><strong>Oferta especial:</strong> pergunte pelas aulas online, com preço que cabe no bolso.</p>
+<a class="btn" href="#contato">Falar com a gente</a></div>
+</section>
 
-Professores de espanhol
+<section id="clientes" role="tabpanel" hidden>
+<h2>Clientes</h2>
+<p class="prose">Algumas empresas, e funcionários delas, que confiam em nós.</p>
+<div class="chips"><span>Bandeirantes T.V.</span><span>Mercado Livre</span></div>
+<div class="two">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIqB1RpPn4GmSBj8Zcd2aedxyaJfodNNGOlkdtnpltrIBEwRVVs7xlIpLbBzl0O9ZbXxUoTS7sBW41raQOKMCr_V9ZG3p5Nf-GhjwFz68OX1dqvl1lSFYtcFEeo_UzrD0E2IHGAeEcyTQ/s1600/Clipboard01.jpg" alt="Clientes da Orcas Idiomas">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfV30I4oG2uWXRY1SVUGan5X3BXa94YUGECyBeh25Jpjf-YGEiKW5WNEqfdc9Pfh5CDqe61cj8nmfDvyDaNt2HcBL1yik_uHuJuBQ7VE1KCGVP4IcfAgRb3JrVtYvi6bnTDPCum_XxQ3Y/s1600/marcas+orcas.jpg" alt="Marcas atendidas pela Orcas Idiomas">
+</div>
+</section>
 
-Somos um grupo de professores que, com a experiência adquirida no ensino de idiomas, decidiu criar uma escola de idiomas com foco no espanhol.
-[Germán G. Sosa] 
-Germán G. Sosa
+<section id="traducoes" role="tabpanel" hidden>
+<h2>Traduções e versões</h2>
+<div class="two">
+<div class="prose">
+<p><strong>Tradução:</strong> conversão de um texto estrangeiro para o português.<br><strong>Versão:</strong> conversão de um texto em português para um idioma estrangeiro.</p>
+<p>Cobrimos todos os setores de atuação, com sigilo, pontualidade, credibilidade e confiabilidade. Nossos tradutores são conceituados, têm vasta experiência de mercado e excelente domínio do português e dos idiomas estrangeiros.</p>
+<div class="chips"><span>Espanhol → Português</span><span>Português → Espanhol</span></div>
+<a class="btn" href="#contato">Solicitar orçamento</a></div>
+<div style="display:grid;gap:1rem">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf4AceEErnoO4BnkiwtZAgZuEMb7ikNWuSWaaOczSoNS7VRBUI0R7tyMKZOYv5pul2GsMhWgn48dGIJfDqM4WIFq0JM24xfFPx6cn-VnVpfp3CfiiFi9NiuFWHz_FOFohVYmBUAkJtp2s/s1600/BANDERA-BRASIL.jpg" alt="Bandeira do Brasil">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkSCZ_Y7L6LnclmVMRkzu3wRwrTbo1ILxU4HCJB7pIXMh50uzPGns6qvpTO32Zq956NOi-QGrWNIkhiKAN2LaaN3WtNB2Nm5PRyhtd1_lx5cjtjfrCR7HUyBvV1EoxpRjbDyDOb5EtgP8/s1600/bandera-espana4.jpg" alt="Bandeira da Espanha">
+</div></div>
+</section>
 
-Professor de espanhol e poeta, apaixonado pelas duas línguas. Licenciado em Administração Naviera e Perito em Administração Naviera pela Universidad de la Marina Mercante (Argentina), com pós-graduação em Formação de Professores para o Ensino Superior pela Universidade Paulista – UNIP (Brasil).
+<section id="curso" role="tabpanel" hidden>
+<h2>Curso de espanhol</h2>
+<div class="two">
+<div class="prose"><p>Dividimos o conhecimento do idioma em quatro destrezas: <strong>escrita, leitura, fala e audição</strong>. O curso desenvolve as quatro, com ênfase na produção oral e escrita, um dos maiores desafios do aluno. Desde o primeiro semestre, o objetivo é que você consiga se comunicar em situações do dia a dia, falando e escrevendo.</p></div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl5izrdFWTnwpgTUv8JWFc5ra9Lb5yYePzBkIBwAFxkTgr-Lc7jEeBmpqqGqWefGXFKWjgTD1Ie4CGVD9cHR6bhu0vON6Vcn3Xkn32znYkzFa9no9gAqgU-nXyLJxfVbSAVXio3mFMTKU/s1600/entrevista-emprego.jpg" alt="Entrevista de emprego">
+</div>
+<h3>Como trabalhamos</h3>
+<div class="two">
+<ol class="prose" style="padding-left:1.2rem">
+<li><strong>Nivelamento:</strong> avaliamos compreensão, fala, leitura e escrita.</li>
+<li><strong>Necessidades:</strong> uma entrevista define o que cada aluno ou empresa precisa.</li>
+<li><strong>Programa:</strong> desenhamos um programa específico, com carga horária adequada aos objetivos.</li>
+<li><strong>Acompanhamento:</strong> enviamos ao RH da empresa um informativo com o progresso dos alunos.</li>
+</ol>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM94PzELZlU-SeonyMAZECOwnr_bdDKaH2WEgBCbtbkitrtMTqB1fMX_oApfiehkUWXJS3CXvWacjzEgxT25V3K04blsaGW8xCv4RMpmZiqSGEprsgtSeoT-bcOivDrwSQn2V6T0V7dKw/s1600/grupo-trabajo350x280.jpg" alt="Grupo de trabalho">
+</div>
+<div class="big"><h3 style="color:#fff;margin-top:0">Curso de Espanhol A1 e A2</h3>
+<p>Do nível iniciante ao início do intermediário, seguindo o Quadro Europeu Comum de Referência. O curso inclui:</p>
+<ul class="check" style="margin:.8rem 0 1.2rem"><li>Livro 1: gramática, exemplos, 63 áudios com diálogos do cotidiano e vocabulário com fotos reais</li><li>Livro 2: mais de 240 exercícios com gabarito</li><li>Vídeos de apoio na web</li><li>2 aulas online grátis de 30 minutos cada</li></ul>
+<a class="btn" href="https://pay.hotmart.com/E92337897T?checkoutMode=2" target="_blank" rel="noopener">Comprar o curso</a></div>
+</section>
 
-Depois de trabalhar em vários empregos na Argentina, mudou-se para o Brasil, onde encontrou sua paixão pelo ensino e pela tradução. Escreve poemas em espanhol e português e reuniu-os no livro Poemas da Alma, em edição bilíngue.
-{Comprar o livro de poemas}
-[Elaine Guerim] 
-Elaine Guerim
-  * Licenciatura em Português e Espanhol 
-  * Certificado de proficiência internacional em espanhol: C2, nível superior (D.E.L.E.) 
-  * CELU – Certificado de Español Lengua y Uso, nível avançado 
-  * Examinadora dos exames internacionais D.E.L.E.
-Os Diplomas de Espanhol como Língua Estrangeira (DELE) são títulos oficiais do grau de domínio do idioma, outorgados pelo Instituto Cervantes em nome do Ministério de Educação da Espanha.
+<section id="contato" role="tabpanel" hidden class="contact">
+<h2>Contato</h2>
+<div class="prose"><p><strong>Aula experimental grátis.</strong> Tire suas dúvidas, conheça os professores e veja o material de estudo, sem compromisso. Para aulas online, fale com o professor Germán e combine dia e horário.</p></div>
+<div class="prose" style="margin-top:1rem">
+<a class="row" href="https://wa.me/5511969400675" target="_blank" rel="noopener"><b>WhatsApp</b> (11) 96940-0675</a>
+<a class="row" href="tel:+5511968927468"><b>Telefone</b> (11) 96892-7468</a>
+<a class="row" href="mailto:orcasidiomas@gmail.com"><b>E-mail</b> orcasidiomas@gmail.com</a>
+<div class="row" style="display:flex;gap:.8rem;padding:1rem 0;font-weight:500"><b style="min-width:6.5rem;color:var(--teal)">Região</b> Cotia, Granja Viana e Vargem Grande Paulista – SP</div>
+</div>
+</section>
+</main>
 
-Nosso quadro conta com professores de espanhol nativos e brasileiros. Consulte também por outros idiomas: inglês, italiano e francês.
+<a class="wa" href="https://wa.me/5511969400675?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20espanhol." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.800 2.800 4.400 3.900 1.600.7 2.300.7 3.100.6.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.2-1.200-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
 
-Aulas particulares de espanhol
-[Reunião de trabalho] 
-Em grupo ou individuais, na sua casa ou na sua empresa.
-  * Aulas individuais e coletivas
-  * In company
-  * Na residência do aluno
-  * Material importado e material desenvolvido pelos próprios professores
-  * Áudios, textos, músicas e filmes
-Para a sua empresa
+<footer>© 2026 Orcas Idiomas · Escola de espanhol em Cotia · <a href="mailto:orcasidiomas@gmail.com">orcasidiomas@gmail.com</a></footer>
 
-Promovemos capacitações em espanhol para funcionários e diretores. Criamos programas personalizados para aulas individuais ou grupos reduzidos, adaptados às necessidades de cada setor e aos interesses dos alunos.
-
-Os cursos são coordenados e supervisionados por especialistas e seguem rigorosos padrões internacionais de ensino.
-[Executivo bem-sucedido] 
-
-Níveis do Quadro Europeu Comum de Referência
-A1BásicoA2BásicoB1IndependenteB2IndependenteC1CompetenteC2Competente
-
-Espanhol para aviação
-65%dos voos internacionais que saem do Brasil vão para países de língua espanhola.
-[Avião decolando] 
-Empresas como GOL e Avianca permitem que o candidato faça prova de espanhol nos processos seletivos.
-
-O curso
-
-Pela nossa experiência, o nível exigido pelas empresas de aviação vai até o B1. Por isso ensinamos até esse nível, o mínimo exigido, com ênfase na fala, sem descuidar de leitura, escrita e interpretação de textos.
-  * A1 e A2: 6 meses
-  * B1: 4 meses
-Oferta especial: pergunte pelas aulas online, com preço que cabe no bolso.
-{Falar com a gente}
-
-Clientes
-
-Algumas empresas, e funcionários delas, que confiam em nós.
-Bandeirantes T.V.Mercado Livre
-[Clientes da Orcas Idiomas] [Marcas atendidas pela Orcas Idiomas] 
-
-Traduções e versões
-Tradução: conversão de um texto estrangeiro para o português.
-Versão: conversão de um texto em português para um idioma estrangeiro.
-
-Cobrimos todos os setores de atuação, com sigilo, pontualidade, credibilidade e confiabilidade. Nossos tradutores são conceituados, têm vasta experiência de mercado e excelente domínio do português e dos idiomas estrangeiros.
-Espanhol → PortuguêsPortuguês → Espanhol
-{Solicitar orçamento}
-[Bandeira do Brasil] [Bandeira da Espanha] 
-
-Curso de espanhol
-Dividimos o conhecimento do idioma em quatro destrezas: escrita, leitura, fala e audição. O curso desenvolve as quatro, com ênfase na produção oral e escrita, um dos maiores desafios do aluno. Desde o primeiro semestre, o objetivo é que você consiga se comunicar em situações do dia a dia, falando e escrevendo.
-[Entrevista de emprego] 
-
-Como trabalhamos
-  1. Nivelamento: avaliamos compreensão, fala, leitura e escrita. 
-  2. Necessidades: uma entrevista define o que cada aluno ou empresa precisa. 
-  3. Programa: desenhamos um programa específico, com carga horária adequada aos objetivos. 
-  4. Acompanhamento: enviamos ao RH da empresa um informativo com o progresso dos alunos. 
-[Grupo de trabalho] 
-Curso de Espanhol A1 e A2
-
-Do nível iniciante ao início do intermediário, seguindo o Quadro Europeu Comum de Referência. O curso inclui:
-  * Livro 1: gramática, exemplos, 63 áudios com diálogos do cotidiano e vocabulário com fotos reais
-  * Livro 2: mais de 240 exercícios com gabarito
-  * Vídeos de apoio na web
-  * 2 aulas online grátis de 30 minutos cada
-{Comprar o curso}
-
-Contato
-Aula experimental grátis. Tire suas dúvidas, conheça os professores e veja o material de estudo, sem compromisso. Para aulas online, fale com o professor Germán e combine dia e horário.
-{WhatsApp (11) 96940-0675} {Telefone (11) 96892-7468} {E-mail orcasidiomas@gmail.com} 
-Região Cotia, Granja Viana e Vargem Grande Paulista – SP
-{WhatsApp} © 2026 Orcas Idiomas · Escola de espanhol em Cotia · {orcasidiomas@gmail.com}    
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')],panels=[...document.querySelectorAll('[role=tabpanel]')];
+function show(id){
+  if(!document.getElementById(id))id='inicio';
+  panels.forEach(p=>p.hidden=p.id!==id);
+  tabs.forEach(t=>{const on=t.dataset.t===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)t.scrollIntoView({inline:'center',block:'nearest'})});
+  document.title=(id==='inicio'?'':document.querySelector('[data-t='+id+']').textContent+' – ')+'Orcas Idiomas';
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
